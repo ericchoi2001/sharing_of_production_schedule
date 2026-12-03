@@ -1,0 +1,313 @@
+{
+  "prod_CHJ": {
+    "BTL": [
+      {
+        "company": "MCS",
+        "emails": [
+          "88.88@hanmail.net"
+        ]
+      },
+      {
+        "company": "동아팩키지",
+        "emails": [
+          "lee0229@ssbd.co.kr",
+          "anhoon@ssbd.co.kr"
+        ]
+      },
+      {
+        "company": "씨씨엘",
+        "emails": [
+          "justinryu@cclind.com",
+          "twkong@cclind.com",
+          "yhlee@cclind.com"
+        ]
+      },
+      {
+        "company": "한국수출포장",
+        "emails": [
+          "hhnoh@keppack.co.kr"
+        ]
+      },
+      {
+        "company": "한성피앤아이",
+        "emails": [
+          "thdguddlf@hanmail.net",
+          "yj5421@hsprint.com"
+        ]
+      },
+      {
+        "company": "헨켈",
+        "emails": [
+          "hojung.kim@henkel.com",
+          "grace.na@henkel.com",
+          "aria.yu@henkel.com"
+        ]
+      }
+    ],
+    "CAN": [
+      {
+        "company": "경원산업",
+        "emails": [
+          "plas3@daum.net",
+          "master@pefilm.co.kr"
+        ]
+      },
+      {
+        "company": "국민피앤텍",
+        "emails": [
+          "derek@kmpnt.com",
+          "lc2gold@daum.net",
+          "amy@kmpnt.com"
+        ]
+      },
+      {
+        "company": "웨스트락",
+        "emails": [
+          "ks.shin@smurfitwestrock.kr"
+        ]
+      }
+    ],
+    "KEG": [
+      {
+        "company": "대일산업",
+        "emails": [
+          "daeil9332@hanmail.net"
+        ]
+      },
+      {
+        "company": "아이에스엘",
+        "emails": [
+          "han@isl4u.com"
+        ]
+      }
+    ]
+  },
+  "prod_GWJ": {
+    "BTL": [
+      {
+        "company": "동아팩키지",
+        "emails": [
+          "lee0229@ssbd.co.kr",
+          "anhoon@ssbd.co.kr"
+        ]
+      },
+      {
+        "company": "씨씨엘",
+        "emails": [
+          "justinryu@cclind.com",
+          "twkong@cclind.com",
+          "yhlee@cclind.com"
+        ]
+      },
+      {
+        "company": "이레에이티",
+        "emails": [
+          "keb6681@ireaat.co.kr"
+        ]
+      },
+      {
+        "company": "한국수출포장",
+        "emails": [
+          "hhnoh@keppack.co.kr"
+        ]
+      },
+      {
+        "company": "한성피앤아이",
+        "emails": [
+          "thdguddlf@hanmail.net",
+          "yj5421@hsprint.com"
+        ]
+      },
+      {
+        "company": "헨켈",
+        "emails": [
+          "hojung.kim@henkel.com",
+          "grace.na@henkel.com",
+          "aria.yu@henkel.com"
+        ]
+      }
+    ],
+    "CAN": [
+      {
+        "company": "경원산업",
+        "emails": [
+          "plas3@daum.net",
+          "master@pefilm.co.kr"
+        ]
+      },
+      {
+        "company": "국민피앤텍",
+        "emails": [
+          "derek@kmpnt.com",
+          "lc2gold@daum.net",
+          "amy@kmpnt.com"
+        ]
+      },
+      {
+        "company": "웨스트락",
+        "emails": [
+          "ks.shin@smurfitwestrock.kr"
+        ]
+      },
+      {
+        "company": "제이아이씨",
+        "emails": [
+          "kdk5454@hanmail.net"
+        ]
+      },
+      {
+        "company": "호명화학",
+        "emails": [
+          "bjmin65@naver.com",
+          "z2195@naver.com"
+        ]
+      }
+    ],
+    "KEG": [
+      {
+        "company": "대일산업",
+        "emails": [
+          "daeil9332@hanmail.net"
+        ]
+      },
+      {
+        "company": "아이에스엘",
+        "emails": [
+          "han@isl4u.com"
+        ]
+      }
+    ],
+    "PET": [
+      {
+        "company": "디엘피",
+        "emails": [
+          "daelimij@naver.com"
+        ]
+      }
+    ]
+  },
+  "prod_ICH": {
+    "BTL": [
+      {
+        "company": "MCS",
+        "emails": [
+          "88.88@hanmail.net"
+        ]
+      },
+      {
+        "company": "동아팩키지",
+        "emails": [
+          "lee0229@ssbd.co.kr",
+          "anhoon@ssbd.co.kr"
+        ]
+      },
+      {
+        "company": "한성피앤아이",
+        "emails": [
+          "thdguddlf@hanmail.net",
+          "yj5421@hsprint.com"
+        ]
+      },
+      {
+        "company": "헨켈",
+        "emails": [
+          "hojung.kim@henkel.com",
+          "grace.na@henkel.com",
+          "aria.yu@henkel.com"
+        ]
+      }
+    ],
+    "CAN": [
+      {
+        "company": "경원산업",
+        "emails": [
+          "plas3@daum.net",
+          "master@pefilm.co.kr"
+        ]
+      },
+      {
+        "company": "삼보판지",
+        "emails": [
+          "fish981107@isambo.com",
+          "kuenteak@isambo.com"
+        ]
+      },
+      {
+        "company": "웨스트락",
+        "emails": [
+          "ks.shin@smurfitwestrock.kr"
+        ]
+      },
+      {
+        "company": "제이아이씨",
+        "emails": [
+          "kdk5454@hanmail.net"
+        ]
+      },
+      {
+        "company": "한국수출포장",
+        "emails": [
+          "hhnoh@keppack.co.kr"
+        ]
+      },
+      {
+        "company": "한성피앤아이",
+        "emails": [
+          "thdguddlf@hanmail.net",
+          "yj5421@hsprint.com"
+        ]
+      }
+    ],
+    "KEG": [
+      {
+        "company": "대일산업",
+        "emails": [
+          "daeil9332@hanmail.net"
+        ]
+      },
+      {
+        "company": "아이에스엘",
+        "emails": [
+          "han@isl4u.com"
+        ]
+      }
+    ],
+    "PET": [
+      {
+        "company": "디엘피",
+        "emails": [
+          "daelimij@naver.com"
+        ]
+      }
+    ]
+  },
+  "prod_JEJU": {
+    "BTL": [
+      {
+        "company": "MCS",
+        "emails": [
+          "88.88@hanmail.net"
+        ]
+      },
+      {
+        "company": "동아팩키지",
+        "emails": [
+          "lee0229@ssbd.co.kr",
+          "anhoon@ssbd.co.kr"
+        ]
+      },
+      {
+        "company": "에이팩",
+        "emails": [
+          "bcm111@a-pack.co.kr"
+        ]
+      },
+      {
+        "company": "이레에이티",
+        "emails": [
+          "keb6681@ireaat.co.kr"
+        ]
+      }
+    ]
+  }
+}
