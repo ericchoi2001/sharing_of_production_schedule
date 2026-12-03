@@ -1,0 +1,41 @@
+﻿.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -c "import win32com.client; print('Outlook 연동 준비 완료')"
+.venv\Scripts\python.exe main.py
+
+
+프로젝트 폴더 이동
+cd "C:\Users\7370\OneDrive - Anheuser-Busch InBev\APAC EA Proc. & Sust_ - General\DIRECT\12 - Operation\PKG\생산계획 업체 전달 (py)"
+
+가상환경 생성 (최초 1회)
+py -m venv .venv
+
+패키지 설치 (최초 1회)
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+생산계획 파일 생성
+.\.venv\Scripts\python.exe main.py
+
+Outlook 메일 초안 생성
+.\.venv\Scripts\python.exe send_outlook.py
+
+평소 사용
+cd "C:\Users\7370\OneDrive - Anheuser-Busch InBev\APAC EA Proc. & Sust_ - General\DIRECT\12 - Operation\PKG\생산계획 업체 전달 (python)"
+.\.venv\Scripts\python.exe main.py
+.\.venv\Scripts\python.exe send_outlook.py
+
+requirements.txt 업데이트 시
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt --upgrade
+
+Python 버전 확인
+py --version
+
+가상환경 재생성 (문제 발생 시)
+Remove-Item -Recurse -Force .venv
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+생산계획만 다시 생성
+.\.venv\Scripts\python.exe main.py
+
+메일 초안만 다시 생성
+.\.venv\Scripts\python.exe send_outlook.py
